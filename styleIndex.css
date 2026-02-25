@@ -1,0 +1,160 @@
+body, html{
+    margin: 0;
+    padding: 0;
+    height: 100%;
+
+}
+
+body {
+    background-color: #645770;
+    color:antiquewhite;
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.paso1, .paso2{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-around;
+}
+
+.RegalosHeader {
+    width: 250px;
+    transition: transform 0.3s ease, filter 0.3s ease;
+    margin-bottom: 30px;
+    display: block;
+    align-self: flex-start;
+}
+
+.Formularios {
+    width: 100%;
+    background-color: #947ea8;
+    min-width: 300px;
+    padding: 20px;
+    border-radius: 15px;
+}
+
+#listaVisual .badge {
+    justify-content: space-between;
+    width: 100%;
+    color: rgb(92, 92, 92);
+    border: 1px solid rgb(104, 65, 101);
+}
+#contenedorExclusiones, 
+#contenedorExclusiones label, 
+#contenedorExclusiones h5,
+#contenedorExclusiones .form-select {
+    color: #000000 !important;
+}
+
+.swal2-popup {
+    background-color: #645770 !important;
+    color: antiquewhite !important;
+}
+.swal2-title, .swal2-content {
+    color: antiquewhite !important;
+}
+
+.border.rounded.bg-light {
+    border-color: #dee2e6 !important;
+}
+
+#dropZone {
+    transition: background-color 0.3s ease, border-color 0.3s ease;
+    border-color: #fff !important;
+}
+
+#dropZone.dragover {
+    background-color: rgba(255, 255, 255, 0.3);
+    border-color: #fff !important;
+}
+
+[draggable="true"] {
+    user-select: none;
+    transition: transform 0.2s;
+}
+
+[draggable="true"]:active {
+    transform: scale(0.9);
+}
+.btn-outline-light {
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    background-color: rgba(255, 255, 255, 0.05);
+}
+
+.btn-outline-light:hover {
+    background-color: rgba(255, 255, 255, 0.2);
+}
+
+.Formularios .btn {
+    border-radius: 10px; 
+    padding: 10px 20px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    font-size: 0.85rem;
+    transition: all 0.3s ease;
+    border: none;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    margin-bottom: 5px;
+}
+
+.Formularios .btn:hover {
+    transform: translateY(-2px); 
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.2);
+    filter: brightness(1.1);
+}
+
+.Formularios .btn:active {
+    transform: translateY(0);
+}
+
+.btn-primary {
+    background-color: #7b6291 !important;
+    color: antiquewhite !important;
+}
+
+.btn-secondary {
+    background-color: #554a5f !important; 
+    color: #ccc !important;
+}
+
+.btn-success {
+    background-color: #6da38e !important; 
+}
+
+.btn-warning {
+    background-color: #d1a16e !important; 
+    color: #4a3a2a !important;
+}
+
+.btn-danger {
+    background-color: #b36b6b !important; 
+}
+
+.btn-info {
+    background-color: #6b8fb3 !important; 
+    color: white !important;
+}
+
+#AgregarParti {
+    border-radius: 50% !important; 
+    width: 40px;
+    height: 40px;
+    padding: 0;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.5rem;
+    margin-left: 10px;
+}
+
+@font-face {
+    font-family: 'MiFuenteCursiva'; 
+    src: url('fonts/5thgradecursive-2.ttf') format('truetype');
+    font-weight: bold;
+    font-style: normal;
+}

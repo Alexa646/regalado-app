@@ -1,0 +1,77 @@
+body, html{
+    margin: 0;
+    padding: 0;
+    height: 100%;
+
+}
+
+body {
+    background-color: #645770;
+    color:antiquewhite;
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.PaginalInicial {
+    text-align: center;
+}
+
+.LogoImg {
+    width: 500px;
+    padding-left: 50px;
+    transition: transform 0.3s ease, filter 0.3s ease;
+    cursor: pointer;
+    display: block;
+    margin-bottom: 30px;
+}
+
+.LogoImg:hover {
+    transform: scale(1.1);
+    filter: brightness(1.2);
+}
+
+.LogoImg:active {
+    transform: scale(0.9);
+}
+
+.PaginalInicial h1 {
+    font-family: MiFuenteCursiva;
+    font-size: 100px;
+    margin: 0;
+}
+
+.PaginalInicial p {
+    color: rgb(226, 214, 197);
+    font-family: 'MiFuenteCursiva';
+}
+
+@font-face {
+    font-family: 'MiFuenteCursiva'; 
+    src: url('fonts/5thgradecursive-2.ttf') format('truetype');
+    font-weight: bold;
+    font-style: normal;
+}
+
+@media(max-width: 600px) {
+    .LogoImg {
+        width: 70%;
+        max-width: 250px;
+    }
+
+    .PaginalInicial h1 {
+        font-size: 50px;
+        margin-top: 10px;
+    }
+}
+
+@media(min-width: 601px) and (max-width: 1024px) {
+    .LogoImg {
+        width: 350px;
+    }
+
+    .PaginalInicial h1 {
+        font-size: 70px;
+    }
+}   
